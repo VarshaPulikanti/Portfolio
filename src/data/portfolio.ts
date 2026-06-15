@@ -169,7 +169,7 @@ export const projects: Project[] = [
     ],
     tech: ["Python", "scikit-learn", "SQL", "Pandas", "Plotly", "Folium"],
     github: "https://github.com/VarshaPulikanti/Datascience_capstone_project",
-    featured: false,
+    featured: true,
   },
 ];
 
