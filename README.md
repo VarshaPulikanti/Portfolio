@@ -2,6 +2,8 @@
 
 Personal portfolio website showcasing my work in AI, Machine Learning, and Full-Stack Development.
 
+**Live site:** [portfolio-three-blond-64.vercel.app](https://portfolio-three-blond-64.vercel.app/)
+
 ## About
 
 Final-year B.Tech Computer Science student at IIIT Surat. This site highlights my projects, technical skills, certifications, and education.
