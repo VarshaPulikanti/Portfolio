@@ -1,49 +1,45 @@
 # Pulikanti Varsha — Portfolio
 
-A modern, responsive portfolio website built with React, TypeScript, Tailwind CSS, and Framer Motion.
+Personal portfolio website showcasing my work in AI, Machine Learning, and Full-Stack Development.
 
-## Quick Start
+## About
+
+Final-year B.Tech Computer Science student at IIIT Surat. This site highlights my projects, technical skills, certifications, and education.
+
+## Sections
+
+- **Hero** — Introduction and contact links
+- **About** — Professional summary and education
+- **Skills** — ML, Deep Learning, Full-Stack, Cloud, Data Science
+- **Projects** — MindForge, E-Commerce, AI Blog, Housing Price Prediction, SpaceX ML
+- **Education & Certifications** — IIIT Surat, DeepLearning.AI, IBM
+- **Contact** — Email, phone, GitHub, LinkedIn
+
+## Tech Stack
+
+- React 19 + TypeScript
+- Vite 6
+- Tailwind CSS 4
+- Framer Motion
+- Lucide React
+
+## Run Locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173) in your browser.
+Open [http://localhost:5173](http://localhost:5173)
 
-## Customize Your Portfolio
-
-All personal content lives in one file:
-
-**`src/data/portfolio.ts`**
-
-Update:
-- Name, email, phone, location
-- GitHub & LinkedIn URLs
-- About section text
-- Skills, projects, certifications
-- Education details
-
-### Project Links
-
-Replace `#` placeholders in `projects` with your real GitHub and live demo URLs.
-
-### Resume
-
-Place your resume PDF at `public/resume.pdf` and update `resumeUrl` in the data file.
-
-## Deploy
+## Build
 
 ```bash
 npm run build
 ```
 
-Deploy the `dist` folder to [Vercel](https://vercel.com), [Netlify](https://netlify.com), or GitHub Pages.
+## Contact
 
-## Tech Stack
-
-- React 19 + TypeScript
-- Vite 8
-- Tailwind CSS 4
-- Framer Motion
-- Lucide React icons
+- **Email:** pulikantivarsha@gmail.com
+- **GitHub:** [github.com/VarshaPulikanti](https://github.com/VarshaPulikanti)
+- **LinkedIn:** [linkedin.com/in/varshapulikanti](https://www.linkedin.com/in/varshapulikanti/)
